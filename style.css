@@ -1,0 +1,51 @@
+#currentWeather .card {
+  background: #e0f7fa;
+}
+
+.forecast-card {
+  min-width: 150px;
+}
+
+.delete-fav {
+  cursor: pointer;
+}
+
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #e0e0e0;
+}
+
+.dark-mode h1, .dark-mode h5 {
+    color: #ffffff;
+}
+
+.dark-mode .card {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border-color: #333;
+}
+
+.dark-mode #currentWeather .card {
+    background: #003c44;
+}
+
+.dark-mode .list-group-item {
+    background-color: #2a2a2a;
+    border-color: #333;
+    color: #e0e0e0;
+}
+
+.dark-mode .form-control {
+    background-color: #2a2a2a;
+    border-color: #333;
+    color: #e0e0e0;
+}
+
+.dark-mode .form-control::placeholder {
+    color: #888;
+}
+
+.dark-mode .modal-content {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
